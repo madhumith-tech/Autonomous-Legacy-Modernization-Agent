@@ -1,0 +1,8 @@
+[
+  {"id": 1, "file": "utils.py", "depends_on": [],
+   "issues": ["integer_division", "unicode"],
+   "business_rules": [], "status": "pending"},
+  {"id": 2, "file": "billing.py", "depends_on": [1],
+   "issues": ["print", "old_except", "iteritems"],
+   "business_rules": [], "status": "pending"}
+]
